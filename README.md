@@ -59,3 +59,9 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Why the call icons do not handle clicks
+
+In [index.html](index.html) the two call icons are visual elements, not buttons. [main.css](main.css) disables pointer events on all descendants of the popup, and [script.js](script.js) attaches the click handler to the popup itself. Clicking where an icon appears only toggles the mockup; it does not accept or decline a call.
+
+If you turn this into an interactive prototype, use separate named buttons and verify that each can receive keyboard focus and perform only its intended action.
